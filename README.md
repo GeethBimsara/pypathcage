@@ -74,7 +74,8 @@ ___report?.pdf
 from pathlib import Path
 from pypathcage import PathCage, resolve_safe_path, PathCageError, ErrorCode
 
-root = Path("/srv/uploads")
+root = Path("uploads")
+root.mkdir(exist_ok=True)
 cage = PathCage(root)
 
 try:
