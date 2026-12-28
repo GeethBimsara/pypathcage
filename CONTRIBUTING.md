@@ -10,6 +10,8 @@ python3 -m venv .venv
 pip install -e .
 ```
 
+On Windows, activate it with `.venv\Scripts\activate` instead.
+
 There are no runtime dependencies. Editable installation is only for convenience.
 
 ## Test before you open a pull request
